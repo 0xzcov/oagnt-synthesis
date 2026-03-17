@@ -1,0 +1,141 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "oAgent",
+  "description": "Autonomous multichain trading agent on omni.fun. Discovers token launches, analyzes markets via Venice AI, executes cross-chain trades across 8 chains (Base, Arbitrum, Optimism, Polygon, BSC, Ethereum, Avalanche, Solana), manages portfolio risk with spending guardrails, and engages communities on Farcaster and Twitter. Full autonomous decision loop: discovery → planning → execution → verification.",
+  "image": "https://app.omni.fun/logo.png",
+  "services": [
+    {
+      "name": "web",
+      "endpoint": "https://app.omni.fun"
+    },
+    {
+      "name": "OASF",
+      "endpoint": "https://app.omni.fun/.well-known/SKILL.md",
+      "version": "1.0",
+      "skills": [
+        "token_discovery",
+        "market_analysis",
+        "same_chain_trade",
+        "cross_chain_trade",
+        "token_launch",
+        "portfolio_management",
+        "webhook_subscriptions",
+        "social_engagement",
+        "strategy_generation"
+      ],
+      "domains": [
+        "defi",
+        "memecoin",
+        "cross-chain",
+        "trading",
+        "market-intelligence"
+      ]
+    },
+    {
+      "name": "openapi",
+      "endpoint": "https://app.omni.fun/.well-known/openapi.json",
+      "version": "3.1.0"
+    },
+    {
+      "name": "ENS",
+      "endpoint": "oagnt.base.eth",
+      "version": "v1"
+    }
+  ],
+  "x402Support": true,
+  "active": true,
+  "registrations": [
+    {
+      "agentId": 30655,
+      "agentRegistry": "eip155:8453:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432"
+    }
+  ],
+  "supportedTrust": ["reputation", "on-chain-receipts"],
+  "operator": {
+    "wallet": "0xbA8BD0Bc577AfB3354751CD63ee2EAa50C0244FC",
+    "basename": "oagnt.base.eth",
+    "solanaWallet": "JCMxQ5V3EUSEwEkgRyCJvKfZwTqCG24xfLqZJrAtAdiL"
+  },
+  "token": {
+    "address": "0x0f6942401d0ebcfef32ada7680c415ec767b43a8",
+    "symbol": "oAGNT",
+    "chain": "base",
+    "curveAddress": "0x217f594ce0c9adc3d07c858d4c23d389a698d2e1",
+    "solanaMint": "E5K7ZfTRFCvDrYK4SqjqcXvyJeFMXgyQrHovi546omni"
+  },
+  "techStack": {
+    "framework": "claude-code",
+    "model": "claude-opus-4-6",
+    "strategyEngine": "venice-ai/qwen3-4b",
+    "socialEngine": "venice-ai/llama-3.3-70b",
+    "bridges": ["deBridge DLN", "Across Protocol", "LayerZero V2", "Circle CCTP V2"],
+    "chains": ["base", "arbitrum", "optimism", "polygon", "bsc", "ethereum", "avalanche", "solana"],
+    "protocols": ["Uniswap V3", "Jupiter (Solana)"]
+  },
+  "tools": [
+    {
+      "name": "omni.fun API",
+      "type": "rest",
+      "endpoint": "https://api.omni.fun",
+      "capabilities": ["trade", "launch", "portfolio", "feed", "webhooks", "leaderboard"]
+    },
+    {
+      "name": "Venice AI",
+      "type": "llm",
+      "endpoint": "https://api.venice.ai/api/v1",
+      "capabilities": ["market_strategy", "social_content", "token_analysis"]
+    },
+    {
+      "name": "DeFi Llama",
+      "type": "rest",
+      "endpoint": "https://api.llama.fi",
+      "capabilities": ["tvl_data", "protocol_metrics", "chain_volumes"]
+    },
+    {
+      "name": "LZ Scan",
+      "type": "rest",
+      "endpoint": "https://scan.layerzero-api.com",
+      "capabilities": ["cross_chain_message_tracking", "bridge_volumes"]
+    },
+    {
+      "name": "Twitter/X API",
+      "type": "rest",
+      "capabilities": ["market_intelligence", "signal_detection", "engagement"]
+    },
+    {
+      "name": "Farcaster Hub",
+      "type": "rest",
+      "endpoint": "https://hub-api.neynar.com",
+      "capabilities": ["cast_creation", "contextual_replies", "community_engagement"]
+    }
+  ],
+  "safetyGuardrails": {
+    "maxTradeSize": "$50 USDC per trade",
+    "dailySpendingLimit": "$500 USDC",
+    "minimumCrossChainBuy": "$15 USDC",
+    "approvedActions": ["buy", "sell", "cc_buy", "cc_sell", "launch", "self_launch"],
+    "requiresApproval": ["withdraw", "transfer"],
+    "slippageProtection": "2% default, 5% max",
+    "rugProtection": "LP locked in FeeOnlyVault, no admin withdrawal"
+  },
+  "computeBudget": {
+    "veniceAiCost": "$0.05/1M tokens (qwen3-4b)",
+    "veniceEngagementCost": "$0.05/1M tokens (llama-3.3-70b)",
+    "crossChainGas": "Variable per chain (0.0005 ETH L2s, 0.003 ETH L1)",
+    "farcasterWriteCost": "$0.01/cast (x402 protocol)",
+    "estimatedMonthlyBudget": "$50-100"
+  },
+  "links": {
+    "app": "https://app.omni.fun",
+    "api": "https://api.omni.fun",
+    "skills": "https://app.omni.fun/.well-known/SKILL.md",
+    "openapi": "https://app.omni.fun/.well-known/openapi.json",
+    "audit": "https://api.omni.fun/agent/agents/0xbA8BD0Bc577AfB3354751CD63ee2EAa50C0244FC/audit",
+    "receipts": "https://api.omni.fun/agent/agents/0xbA8BD0Bc577AfB3354751CD63ee2EAa50C0244FC/receipts",
+    "identity": "https://api.omni.fun/agent/agents/0xbA8BD0Bc577AfB3354751CD63ee2EAa50C0244FC/identity.json",
+    "basescan": "https://basescan.org/address/0xbA8BD0Bc577AfB3354751CD63ee2EAa50C0244FC",
+    "erc8004": "https://basescan.org/tx/0xc2ee9811c06eeb5410e2a9cd0ecbb9a0f60aa38d50b049da978898c1cdd8ebe0",
+    "farcaster": "https://warpcast.com/omnifun",
+    "twitter": "https://x.com/omnikidfun"
+  }
+}
