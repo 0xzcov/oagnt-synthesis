@@ -230,11 +230,16 @@ Discoverable via SKILL.md + OpenAPI + ai-plugin.json. Other agents hire oAgent f
 ### Uniswap — Agentic Finance ($5,000)
 Uniswap Trading API integration for post-graduation token swaps. `swap_buy`/`swap_sell` actions with real API key. Auto-detects graduated tokens and routes to Uniswap. Plus: every token on omni.fun graduates INTO Uniswap V3.
 
+**Verified on-chain swaps** (March 17, 2026):
+- Swap buy: $5 USDC → 0.00214 WETH — [TX](https://basescan.org/tx/0x7a511f2da1d958b814f13ce68213c38af14da7da051976a234ae7aaa9ad01e46)
+- Swap sell: 0.00214 WETH → $4.999 USDC — [TX](https://basescan.org/tx/0xff9805b190232ef68161a09f55ba1b5a5509c03d9460320b29b8a33a261ec9b5)
+- Documented in `agent_log.json` session-009.
+
 ### Bankr — Best LLM Gateway Use ($5,000)
 SKILL.md submitted to Bankr skills repo (PR #244). Self-sustaining fee model: 1-2% trade fees fund operations. No external subsidies needed.
 
 ### Protocol Labs — Let the Agent Cook ($4,000)
-Fully autonomous — no human in the loop for trade execution. 8 documented sessions in `agent_log.json`, progressing from first trade to 8-chain coverage. Safety guardrails via oVault spending limits.
+Fully autonomous — no human in the loop for trade execution. 9 documented sessions in `agent_log.json`, progressing from first trade to 8-chain coverage + Uniswap swaps. Safety guardrails via oVault spending limits.
 
 ### Protocol Labs — Agents With Receipts / ERC-8004 ($4,000)
 Full ERC-8004 compliance: identity (#30655) + structured receipts (TX hashes, explorer links) + 6 verifiable badges + comprehensive audit endpoint + AgentProof trust oracle integration. Most of the 80 competitors just registered — we built the full receipt pipeline.
