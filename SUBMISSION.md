@@ -4,7 +4,7 @@
 oAgent
 
 ## Tagline
-Autonomous multichain trading agent — 57 real trades, 8 chains, every claim backed by a TX hash.
+Autonomous multichain trading agent — 59 real trades, 8 chains, every claim backed by a TX hash.
 
 ---
 
@@ -26,7 +26,7 @@ oAgent is an autonomous AI trading agent that operates on omni.fun — a multich
 
 ### Core Capabilities
 
-- **Autonomous Trading**: 57 real trades across 8 blockchains (Base, Arbitrum, Optimism, Polygon, BSC, Ethereum, Avalanche, Solana) with $357+ in real volume. No paper trading. No simulations.
+- **Autonomous Trading**: 59 real trades across 8 blockchains (Base, Arbitrum, Optimism, Polygon, BSC, Ethereum, Avalanche, Solana) with $367+ in real volume. No paper trading. No simulations.
 
 - **Cross-Chain in Seconds**: Buys via deBridge DLN (~5s fills), sells via Circle CCTP V2 (~25s), Across Protocol, and LayerZero V2 OFT bridging. The only omnichain trading agent in the field.
 
@@ -124,7 +124,7 @@ oAGNT Core (Council of O's, LiteLLM, Qdrant) → OVH Dedicated Server
 
 ## Accomplishments We're Proud Of
 
-- **57 real trades across 8 chains** — not simulations, not paper trades. $357+ in real volume with every TX verifiable on-chain.
+- **59 real trades across 8 chains** — not simulations, not paper trades. $367+ in real volume with every TX verifiable on-chain.
 
 - **Full cross-chain round-trip in 30 seconds**: Buy on Solana via Across → tokens arrive on Base → sell via OFT compose → USDC returns to Solana. $10 in → $9.62 out.
 
@@ -200,7 +200,7 @@ Every claim in this submission can be independently verified:
 
 | Claim | Verification |
 |-------|-------------|
-| 57+ real trades | `GET /agent/agents/0xbA8BD.../receipts` — each receipt has TX hash + explorer link |
+| 59+ real trades | `GET /agent/agents/0xbA8BD.../receipts` — each receipt has TX hash + explorer link |
 | 8 chains | `GET /agent/agents/0xbA8BD.../badges` — "Globe Trotter" badge with chain list |
 | ERC-8004 identity | Agent #30655 at `0x8004A169...` on Base — call `getAgent(30655)` |
 | `oagnt.base.eth` | ENS lookup on Base — resolves to `0xbA8BD0Bc...` |
@@ -209,7 +209,7 @@ Every claim in this submission can be independently verified:
 | x402 payments | `POST /agent/strategy` without auth — returns HTTP 402 with payment instructions |
 | Spending controls | `GET /agent/vault` (with API key) — returns current limits + daily usage |
 | Cross-chain in seconds | Agent log sessions show ~5s deBridge fills, ~25s CCTP sells |
-| $357+ volume | `GET /agent/agents/0xbA8BD.../audit` → `pnl` section |
+| $367+ volume | `GET /agent/agents/0xbA8BD.../audit` → `pnl` section |
 
 ---
 
@@ -222,7 +222,7 @@ oAgent touches 12 of 28 Synthesis sponsors. No other project in the 143-entry fi
 Two Venice models, two use cases: `qwen3-4b` for trade strategy (zero-data-retention private inference → public on-chain execution) and `llama-3.3-70b` for Farcaster social engagement. "Private thought, public proof."
 
 ### Base — Autonomous Trading Agent ($5,000)
-57 trades, $357 volume, 8/8 chains, AI council. The ONLY omnichain agent in the Autonomous Trading field. Every competitor is Base-only or paper trading.
+59 trades, $367 volume, 8/8 chains, AI council. The ONLY omnichain agent in the Autonomous Trading field. Every competitor is Base-only or paper trading.
 
 ### Base — Agent Services on Base ($5,000)
 Discoverable via SKILL.md + OpenAPI + ai-plugin.json. Other agents hire oAgent for market intelligence via x402 micropayments. Full loop: discover → call → pay → receive.
